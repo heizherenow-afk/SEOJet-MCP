@@ -111,6 +111,7 @@ In addition to the full server at `/api/mcp`, scoped Streamable HTTP endpoints a
 
 ## Registry & Verification
 
+- **Glama Connector (Verified):** [![SEOJet MCP connector](https://glama.ai/mcp/connectors/app.web.tryseojet/seojet-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/app.web.tryseojet/seojet-mcp)
 - **Official MCP Registry:** https://registry.modelcontextprotocol.io/v0.1/servers?search=seojet (`app.web.tryseojet/seojet-mcp`)
 - **HTTP Verification Record:** https://tryseojet.web.app/.well-known/mcp-registry-auth
 - **Guides & Resources:** https://tryseojet.web.app/dashboard/blogs/
