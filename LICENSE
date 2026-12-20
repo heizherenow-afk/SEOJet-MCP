@@ -1,0 +1,25 @@
+Copyright (c) 2026 SEOJet (https://tryseojet.web.app).
+All rights reserved.
+
+PROPRIETARY NOTICE — NOT OPEN SOURCE
+
+This repository contains only public documentation, connection instructions,
+and Official Model Context Protocol (MCP) registry metadata ("Documentation")
+for connecting to the hosted commercial SEOJet MCP service.
+
+1. No Open-Source License Granted.
+   This repository is NOT open-source software. No license is granted to copy,
+   modify, distribute, sublicense, reverse engineer, host, or create derivative
+   works of the SEOJet platform, APIs, backend services, scrapers, scoring
+   engines, or trademarks.
+
+2. Hosted Service Terms.
+   Use of the hosted SEOJet MCP endpoint (https://tryseojet-backend.vercel.app/api/mcp)
+   and related APIs is subject to the SEOJet Terms of Service available at
+   https://tryseojet.web.app/dashboard/terms/ and requires an active SEOJet
+   account and valid authentication credentials.
+
+3. Limited Permission for MCP Directories & AI Clients.
+   MCP directories, registries, and AI clients may read, index, and display the
+   metadata in README.md and server.json strictly for discovering and connecting
+   users to the official hosted SEOJet MCP service.
